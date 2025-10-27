@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body class="container">
+
+    <!-- ---------------------------------------------- -->
+
+    <!-- mainpage -->
+
+
+    <div class="container">
+        <nav id="main-header"> <!--Header-->
+            <div class="row header align-items-center">
+
+
+                <div class="col-lg-6 col-md-6 col-sm-6 col-6 d-flex">
+                    <div class="leftsideheader d-flex g-5">
+                        <div class="toggle-btn  p-1 d-flex align-items-center justify-content-center">
+                            <button onclick="togglebar()"><i class="bi bi-list"></i></button>
+                        </div>
+                        <div class="logo-name d-flex align-items-center">
+                            <img src="Asset/Logo.png.png" alt="">
+                            <h2>Fellok</h2>
+                        </div>
+                    </div>
+                    <div
+                        class="middleheader w-75 ms-5 d-flex d-none d-lg-flex align-items-center justify-content-center">
+                        <div class="searchicon"><i class="bi bi-search"></i></div>
+                        <div class="searchinput"><input type="text" placeholder=" Search"></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6 col-6">
+                    <div class="rightsideheader d-flex  justify-content-end">
+                        <div class="lists">
+                            <ul>
+
+                                <li>
+                                    <a href="">
+                                        <i class="bi bi-gear-fill"></i>
+                                    </a>
+                                </li>
+                                <li class="carticon">
+                                    <a href="">
+                                        <i class="bi bi-cart-fill"></i>
+                                    </a>
+                                    <span class="cartsign">1</span>
+                                </li>
+                                <li class="notificationicon">
+                                    <a href="">
+                                        <i class="bi bi-bell-fill"></i>
+                                        <span class="notificationsign"></span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        <img src="Asset/dots.png" alt="" class="dotsimg">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        <img src="Asset/testimonialspic.png.jpg" class="profilepic">
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+        <!-- ---------------------------------------------- -->
+
+
+        <!-- slidebar -->
+        <aside id="slidebar" class="slidebar">
+            <div class="slidebarclass">
+                <ul>
+                    <li class="active"><a href=""><i class="bi bi-calendar2-event-fill"></i><span>Home</span></a>
+                    </li>
+
+                    <div class="accordion">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#flush-collapseOne"><i class="bi bi-envelope-fill"></i>
+                                <span> Dashboard</span>
+                            </button>
+                        </h2>
+                        <div id="flush-collapseOne" class="accordion-collapse collapse">
+                            <div class="accordion-body">
+                                <ul class="sub-menu">
+                                    <li><a href="">Folder</a></li>
+                                    <li><a href="">Document</a></li>
+                                    <li><a href="">Project</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                    <span class="slidebarmenuheading mt-2">App</span>
+                    <li><a href=""><i class="bi bi-calendar2-event-fill"></i><span>Calender</span></a></li>
+                    <li><a href=""><i class="bi bi-chat-fill"></i><span>Chat</span></a></li>
+                    <li><a href=""><i class="bi bi-envelope-fill"></i><span>Email</span></a></li>
+                    <li><a href=""><i class="bi bi-calendar2-event-fill"></i><span>Events</span></a></li>
+                    <li><a href=""><i class="bi bi-bar-chart-fill"></i><span>E Commerce</span></a></li>
+                    <li><span class="slidebarmenuheading mt-2">Pages</span></li>
+                    <li>
+                        <div class="accordion">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseTwo"><i class="bi bi-envelope-fill"></i>
+                                    <span> Social</span>
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    <ul class="sub-menu">
+                                        <li><a href="">Folder</a></li>
+                                        <li><a href="">Document</a></li>
+                                        <li><a href="">Project</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </li>
+
+                    <li><a href=""><i class="bi bi-phone-landscape-fill"></i><span>Landing</span></a></li>
+                    <li><a href=""><i class="bi bi-lock-fill"></i><span>Aunthentication</span></a></li>
+                    <li><a href=""><i class="bi bi-person-fill"></i><span>User</span></a></li>
+                    <li><a href=""><i class="bi bi-currency-dollar"></i><span>Pricing</span></a></li>
+                    <li><span class="slidebarmenuheading mt-2">Pages</span></li>
+                    <li>
+                        <div class="accordion">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseThree"><i class="bi bi-envelope-fill"></i>
+                                    <span> Social</span>
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    <ul class="sub-menu">
+                                        <li><a href="">Folder</a></li>
+                                        <li><a href="">Document</a></li>
+                                        <li><a href="">Project</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </li>
+                    <li><a href=""><i class="bi bi-ui-checks"></i><span>Forms</span></a></li>
+                    <li><a href=""><i class="bi bi-file-spreadsheet-fill"></i><span>Tables</span></a></li>
+                    <li><a href=""><i class="bi bi-bing"></i><span>Icons</span></a></li>
+                    <li><a href=""><i class="bi bi-geo-alt-fill"></i><span>Maps</span></a></li>
+                    <li><a href=""><i class="bi bi-amd"></i><span>Components</span></a></li>
+                    <li><span class="slidebarmenuheading mt-2">Pages</span></li>
+                    <li>
+                        <div class="accordion">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseFour"><i class="bi bi-envelope-fill"></i>
+                                    <span> Social</span>
+                                </button>
+                            </h2>
+                            <div id="flush-collapseFour" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    <ul class="sub-menu">
+                                        <li><a href="">Folder</a></li>
+                                        <li><a href="">Document</a></li>
+                                        <li><a href="">Project</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </li>
+                    <li><a href=""><i class="bi bi-skip-start-circle-fill"></i><span>Getting Started</span></a></li>
+                    <li><a href=""><i class="bi bi-archive"></i><span>Faq</span></a></li>
+                    <li><a href=""><i class="bi bi-aspect-ratio-fill"></i><span>Gulq</span></a></li>
+                    <li><a href=""><i class="bi bi-file-earmark-fill"></i><span>Design File</span></a></li>
+                    <li><a href=""><i class="bi bi-door-closed-fill"></i><span>Changelog</span></a></li>
+                </ul>
+            </div>
+
+        </aside>
+
+        <main>
+            <div class="row justify-content-center">
+
+
+                <div class="col-lg-5 col-md-5 col-sm-10 commoncard p-3  mt-3 mx-2">
+                    <div class="card-header ">
+                        <div class="card-heading">
+                            <h6>Weekly Sales</h6>
+                        </div>
+                    </div>
+                    <div class="card-body d-flex px-1 py-2">
+                        <div class="col cardbodyleft ">
+                            <h2>$47K</h2>
+                            <span class="green"><small>+3.5%</small></span>
+                        </div>
+                        <div class="col-auto cardbodyright">
+                            <img class="firstdivimgs" src="Asset/img1.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-5 col-sm-10 commoncard p-3  mt-3 mx-2">
+                    <div class="card-header">
+                        <div class="card-heading">
+                            <h6>Total Order</h6>
+                        </div>
+                    </div>
+                    <div class="card-body d-flex px-1 py-2">
+                        <div class="col cardbodyleft ">
+                            <h2>$58.4K</h2>
+                            <span class="blue"><small>+13.6%</small></span>
+                        </div>
+                        <div class="col-auto cardbodyright">
+                            <img class="firstdivimgs" src="Asset/img2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-md-5 col-sm-10 commoncard p-3  mt-3 mx-2">
+                    <div class="row">
+                        <div class="col-9">
+                            <div class="marketheading">
+                                <h6>Market Share</h6>
+                            </div>
+                            <div class="marketbodyleft">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center">
+                                        <span class="bluecolorspan mb-1"></span>
+                                        <h6 class="ps-2 mb-0">Samsung</h6>
+                                    </div>
+                                    <span>33%</span>
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center">
+                                        <span class="lightbluecolorspan mb-1"></span>
+                                        <h6 class="ps-2 mb-0">Huawei</h6>
+                                    </div>
+                                    <span>33%</span>
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center">
+                                        <span class="greycolorspan mb-1"></span>
+                                        <h6 class="ps-2 mb-0">Apple</h6>
+                                    </div>
+                                    <span>33%</span>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="col-3 imgnumber d-flex justify-content-center align-items-center px-1 py-2">
+                            <img class="firstdivimgs" src="Asset/img3.png" alt="">
+                            <div class="number">
+                                <h4>26M</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-5 col-sm-10 commoncard p-3  mt-3 mx-2">
+
+                    <div class="row">
+                        <div class="col">
+                            <h6>Weather</h6>
+                        </div>
+                        <div class="col-auto pe-4"><i class="bi bi-three-dots"></i></div>
+                    </div>
+
+                    <div class="row px-3 py-1">
+                        <div class="col-4 d-flex align-items-center justify-content-start"><img class="firstdivimgs"
+                                src="Asset/img4.png" alt=""></div>
+                        <div class="col-4 d-flex flex-column pt-3">
+                            <h6>New York City</h6>
+                            <small class="text-danger fw-medium">Sunny</small>
+                            <small class="text-secondary fw-medium">Precipitation: 50%</small>
+                        </div>
+                        <div class="col-4 d-flex flex-column align-items-end justify-content-center">
+                            <h2>31°</h2>
+                            <h6>32° / 25°</h6>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row justify-content-center">
+                <!-- running project div -->
+                <div class="col-lg-5 col-md-10 col-sm-10 mt-3 runningproject mx-2">
+                    <!-- running project header -->
+                    <div class="row runningproject-header ">
+                        <div class="col-6 runningorderheading d-flex align-items-center justify-content-start">
+                            Running
+                            Projects</div>
+                        <div class="col-6 d-flex align-items-center justify-content-end">
+                            <select class="form range" aria-label="Default select example">
+                                <option selected>Last 6 months</option>
+                                <option value="1">Last year</option>
+                                <option value="2">Last 2 years</option>
+                                <option value="3">Last 3 years</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- running project body -->
+                    <div class="row runningproject-body px-2">
+
+
+                        <div class="row mt-3 px-2">
+                            <div class="col-6  d-flex runningprojectleft">
+                                <div class="avatar1">
+                                    <div class="avatarinitial">
+                                        <h5>M</h5>
+                                    </div>
+                                </div>
+                                <div class="avatarname d-flex align-items-center ps-3">
+                                    <h6>Malaravan</h6>
+                                    <span>79%</span>
+                                </div>
+                            </div>
+
+                            <div class="col-6  runningprojectright ">
+                                <div
+                                    class="row flex-end-center g-0 d-flex align-items-center justify-content-center mt-2">
+                                    <div class="col-auto pe-2">
+                                        <div class="fs-10 fw-semi-bold">25:20:00</div>
+                                    </div>
+                                    <div class="col-5 pe-x1 ps-2">
+                                        <div class="progress bg-200 me-2" style="height: 5px;" role="progressbar"
+                                            aria-valuenow="38" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar rounded-pill" style="width: 38%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt-3 px-2">
+                            <div class="col-6  d-flex runningprojectleft">
+                                <div class="avatar1">
+                                    <div class="avatarinitial">
+                                        <h5>T</h5>
+                                    </div>
+                                </div>
+                                <div class="avatarname d-flex align-items-center ps-3">
+                                    <h6>Tamil</h6>
+                                    <span>92%</span>
+                                </div>
+                            </div>
+
+                            <div class="col-6  runningprojectright ">
+                                <div
+                                    class="row flex-end-center g-0 d-flex align-items-center justify-content-center mt-2">
+                                    <div class="col-auto pe-2">
+                                        <div class="fs-10 fw-semi-bold">12:50:00</div>
+                                    </div>
+                                    <div class="col-5 pe-x1 ps-2">
+                                        <div class="progress bg-200 me-2" style="height: 5px;" role="progressbar"
+                                            aria-valuenow="38" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar rounded-pill" style="width: 38%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt-3 px-2">
+                            <div class="col-6  d-flex runningprojectleft">
+                                <div class="avatar1">
+                                    <div class="avatarinitial">
+                                        <h5>V</h5>
+                                    </div>
+                                </div>
+                                <div class="avatarname d-flex align-items-center ps-3">
+                                    <h6>Vivek</h6>
+                                    <span>79%</span>
+                                </div>
+                            </div>
+
+                            <div class="col-6  runningprojectright ">
+                                <div
+                                    class="row flex-end-center g-0 d-flex align-items-center justify-content-center mt-2">
+                                    <div class="col-auto pe-2">
+                                        <div class="fs-10 fw-semi-bold">25:20:00</div>
+                                    </div>
+                                    <div class="col-5 pe-x1 ps-2">
+                                        <div class="progress bg-200 me-2" style="height: 5px;" role="progressbar"
+                                            aria-valuenow="38" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar rounded-pill" style="width: 38%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt-3 px-2">
+                            <div class="col-6  d-flex runningprojectleft">
+                                <div class="avatar1">
+                                    <div class="avatarinitial">
+                                        <h5>I</h5>
+                                    </div>
+                                </div>
+                                <div class="avatarname d-flex align-items-center ps-3">
+                                    <h6>Iniyan</h6>
+                                    <span>92%</span>
+                                </div>
+                            </div>
+
+                            <div class="col-6  runningprojectright ">
+                                <div
+                                    class="row flex-end-center g-0 d-flex align-items-center justify-content-center mt-2">
+                                    <div class="col-auto pe-2">
+                                        <div class="fs-10 fw-semi-bold">12:50:00</div>
+                                    </div>
+                                    <div class="col-5 pe-x1 ps-2">
+                                        <div class="progress bg-200 me-2" style="height: 5px;" role="progressbar"
+                                            aria-valuenow="38" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar rounded-pill" style="width: 38%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt-3 mb-3 px-2">
+                            <div class="col-6  d-flex runningprojectleft">
+                                <div class="avatar1">
+                                    <div class="avatarinitial">
+                                        <h5>P</h5>
+                                    </div>
+                                </div>
+                                <div class="avatarname d-flex align-items-center ps-3">
+                                    <h6>Prasana</h6>
+                                    <span>92%</span>
+                                </div>
+                            </div>
+
+                            <div class="col-6  runningprojectright ">
+                                <div
+                                    class="row flex-end-center g-0 d-flex align-items-center justify-content-center mt-2">
+                                    <div class="col-auto pe-2">
+                                        <div class="fs-10 fw-semi-bold">12:50:00</div>
+                                    </div>
+                                    <div class="col-5 pe-x1 ps-2">
+                                        <div class="progress bg-200 me-2" style="height: 5px;" role="progressbar"
+                                            aria-valuenow="38" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar rounded-pill" style="width: 38%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- running project footer -->
+                    <div class="row runningprojectfooter">
+                        <div class="col d-flex align-items-center justify-content-center"><a href="">Show more
+                                projects<i class="bi bi-chevron-right"></i></a></div>
+                    </div>
+
+                </div>
+
+                <!-- total sales div -->
+                <div class="col-lg-5 col-md-10 col-sm-10 mt-3 totalsales mx-2">
+                    <!-- total sales header -->
+                    <div class="row totalsales-header">
+                        <div class="col-6 runningorderheading d-flex align-items-center justify-content-start">Total
+                            Sales</div>
+                        <div class="col-6 d-flex align-items-center justify-content-end">
+                            <select class="form range" aria-label="Default select example">
+                                <option selected>January</option>
+                                <option value="1">February</option>
+                                <option value="2">March</option>
+                                <option value="3">April</option>
+                                <option value="4">May</option>
+                                <option value="5">June</option>
+                                <option value="6">July</option>
+                                <option value="7">August</option>
+                                <option value="8">September</option>
+                                <option value="9">October</option>
+                                <option value="10">November</option>
+                                <option value="11">Decenmber</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- total sales body -->
+                    <div class="row totalsales-body">
+                        <div class="col-12">
+                            <img src="Asset/img5.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-10 col-sm-10 mt-3 mx-2 storage">
+
+                    <div class="storage-head d-flex pb-2">
+                        <h6>Using Storage <strong>1775.06 MB</strong> of 2 GB</h6>
+                    </div>
+
+                    <div class="storage-display pb-2">
+                        <div class="progress-stacked mb-3 rounded-3" style="height: 10px;">
+                            <div class="progress" style="width: 43.72%;" role="progressbar" aria-valuenow="43.72"
+                                aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-progress-gradient border-end border-100 border-2"></div>
+                            </div>
+                            <div class="progress" style="width: 18.76%;" role="progressbar" aria-valuenow="18.76"
+                                aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-info border-end border-100 border-2"></div>
+                            </div>
+                            <div class="progress" style="width: 9.38%;" role="progressbar" aria-valuenow="9.38"
+                                aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-success border-end border-100 border-2"></div>
+                            </div>
+                            <!-- <div class="progress" style="width: 28.14%;" role="progressbar" aria-valuenow="28.14"
+                                    aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar bg-200"></div>
+                                </div> -->
+                        </div>
+                    </div>
+
+                    <div class="storage-indicator d-flex pb-2">
+                        <div class="d-flex d-flex align-items-center pe-4"><span
+                                class="bluecolorstoragespan"></span><small>Regular</small></div>
+                        <div class="d-flex d-flex align-items-center pe-4"><span
+                                class="lightcolorstoragespan"></span><small>System</small></div>
+                        <div class="d-flex d-flex align-items-center pe-4"><span
+                                class="redstoragespan"></span><small>Shared</small></div>
+                        <div class="d-flex d-flex align-items-center pe-4"><span
+                                class="greystoragespan"></span><small>Free</small></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-10 col-sm-10 mt-3 mx-2  nostorage">
+                    <div class="outofstorage-content">
+                        <h5>Running out of your space?</h5>
+                        <p>Your storage will be running out soon. Get more space and powerful productivity features.
+                        </p>
+                    </div>
+                    <div class="upgradestoragelink">
+                        <a href=""><small>Upgrade storage <i class="bi bi-chevron-right"></i></small></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-10 col-sm-10 mt-3 mx-2 sellingproductdiv">
+                    <!-- selling product header -->
+                    <div class="sellingproduct-header ">
+                        <div class="row px-2">
+                            <div class="col-6">
+                                <h6>Best Selling Products</h6>
+                            </div>
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <h6>Revenue($)</h6>
+                            </div>
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <h6>Revenue(%)</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- selling product body -->
+                    <div class="sellingproducts-body">
+                        <div class="row d-flex sellingproducts px-2">
+                            <div class="col-6  d-flex p-2">
+                                <div class="sellingproductimg">
+                                    <img src="Asset/sellingpic1.png" alt="">
+                                </div>
+                                <div class="sellingproductpagename  ps-3">
+                                    <h6><strong>Raven Pro</strong></h6>
+                                    <span><small>Landing</small></span>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex  justify-content-end">
+                                    <h6>$1311</h6>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex align-items-center justify-content-end">
+                                    <div class="progress me-3 rounded-3 bg-200" style="height: 5px; width:80px;"
+                                        role="progressbar" aria-valuenow="39" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="progress-bar rounded-pill" style="width: 39%;"></div>
+                                    </div>
+                                    <div>
+                                        <h6>30%</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="row d-flex sellingproducts px-2">
+                            <div class="col-6  d-flex p-2">
+                                <div class="sellingproductimg">
+                                    <img src="Asset/sellingpic2.png" alt="">
+                                </div>
+                                <div class="sellingproductpagename  ps-3">
+                                    <h6><strong>Boots4</strong></h6>
+                                    <span><small>Portfolio</small></span>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex  justify-content-end">
+                                    <h6>$860</h6>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex align-items-center justify-content-end">
+                                    <div class="progress me-3 rounded-3 bg-200" style="height: 5px; width:80px;"
+                                        role="progressbar" aria-valuenow="39" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="progress-bar rounded-pill" style="width: 39%;"></div>
+                                    </div>
+                                    <div>
+                                        <h6>26%</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="row d-flex sellingproducts px-2">
+                            <div class="col-6  d-flex p-2">
+                                <div class="sellingproductimg">
+                                    <img src="Asset/sellingpic3.png" alt="">
+                                </div>
+                                <div class="sellingproductpagename  ps-3">
+                                    <h6><strong>Fallcon</strong></h6>
+                                    <span><small>Admin</small></span>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex  justify-content-end">
+                                    <h6>$539</h6>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex align-items-center justify-content-end">
+                                    <div class="progress me-3 rounded-3 bg-200" style="height: 5px; width:80px;"
+                                        role="progressbar" aria-valuenow="39" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="progress-bar rounded-pill" style="width: 39%;"></div>
+                                    </div>
+                                    <div>
+                                        <h6>16%</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="row d-flex sellingproducts px-2">
+                            <div class="col-6  d-flex p-2">
+                                <div class="sellingproductimg">
+                                    <img src="Asset/sellingpic5.png" alt="">
+                                </div>
+                                <div class="sellingproductpagename  ps-3">
+                                    <h6><strong>Regin Pro</strong></h6>
+                                    <span><small>Agency</small></span>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex  justify-content-end">
+                                    <h6>$280</h6>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex align-items-center justify-content-end">
+                                    <div class="progress me-3 rounded-3 bg-200" style="height: 5px; width:80px;"
+                                        role="progressbar" aria-valuenow="39" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="progress-bar rounded-pill" style="width: 39%;"></div>
+                                    </div>
+                                    <div>
+                                        <h6>8%</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="row d-flex sellingproducts px-2">
+                            <div class="col-6  d-flex p-2">
+                                <div class="sellingproductimg">
+                                    <img src="Asset/sellingpic4.png" alt="">
+                                </div>
+                                <div class="sellingproductpagename  ps-3">
+                                    <h6><strong>Slick</strong></h6>
+                                    <span><small>Builder</small></span>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex  justify-content-end">
+                                    <h6>$280</h6>
+                                </div>
+
+                            </div>
+
+                            <div class="col-3 d-flex align-items-center justify-content-end">
+                                <div class="d-flex align-items-center justify-content-end">
+                                    <div class="progress me-3 rounded-3 bg-200" style="height: 5px; width:80px;"
+                                        role="progressbar" aria-valuenow="39" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="progress-bar rounded-pill" style="width: 39%;"></div>
+                                    </div>
+                                    <div>
+                                        <h6>8%</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- selling product footer -->
+                    <div class="sellingproduct-footer">
+                        <div class="row px-2">
+                            <div class="col-6 d-flex align-items-center justify-content-start">
+                                <div class="dropdown">
+                                    <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Choose Dates
+                                    </button>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Last 7 days</a></li>
+                                        <li><a class="dropdown-item" href="#">Last Year</a></li>
+                                        <li><a class="dropdown-item" href="#">Last 2 Years</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="col-6 d-flex align-items-center justify-content-end">
+                                <button class="w-25 border border-none">View All</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4 col-md-10 col-sm-10 mt-3 mx-2 sharedproductdiv">
+                    <!-- shared product header -->
+                    <div class="sharedproduct-header">
+                        <div class="row px-2">
+                            <div class="col-6 d-flex align-items-center justify-content-start">
+                                <h6>Shared Files</h6>
+                            </div>
+                            <div class="col-6 d-flex align-items-center justify-content-end">
+                                <h6>View All</h6>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- shared product body -->
+                    <div class="sharedproduct-body">
+                        <div class="row sharedproducts px-2">
+                            <div class="col-12 d-flex align-items-center pt-3 pb-2 px-2">
+
+                                <div class="sharedfilesimg">
+                                    <img src="Asset/img7.png" alt="">
+                                </div>
+                                <div class="ps-3">
+                                    <h6><strong>apple-smart-watch-ong</strong></h6>
+                                    <span><strong>Antony </strong>Just Now</span>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row sharedproducts px-2">
+                            <div class="col-12 d-flex align-items-center pt-3 pb-2 px-2">
+
+                                <div class="sharedfilesimg">
+                                    <img src="Asset/img8.png" alt="">
+                                </div>
+                                <div class="ps-3">
+                                    <h6><strong>iphone.jpg</strong></h6>
+                                    <span><strong>Antony </strong> Yesteday at 1:30 PM</span>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row sharedproducts px-2">
+                            <div class="col-12 d-flex align-items-center pt-3 pb-2 px-2">
+
+                                <div class="sharedfilesimg">
+                                    <img src="Asset/img9.png" alt="">
+                                </div>
+                                <div class="ps-3">
+                                    <h6><strong>Falcon v1.8.2</strong></h6>
+                                    <span><strong>Jane </strong>27 Sep at 10:30 AM </span>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row sharedproducts px-2">
+                            <div class="col-12 d-flex align-items-center pt-3 pb-2 px-2">
+
+                                <div class="sharedfilesimg">
+                                    <img src="Asset/img10.png" alt="">
+                                </div>
+                                <div class="ps-3">
+                                    <h6><strong>iMac.png</strong></h6>
+                                    <span><strong>Rowen </strong>Jane 27 Sep at 10:30 AM</span>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row sharedproducts px-2">
+                            <div class="col-12 d-flex align-items-center pt-3 pb-2 px-2">
+
+                                <div class="sharedfilesimg">
+                                    <img src="Asset/img11.png" alt="">
+                                </div>
+                                <div class="ps-3">
+                                    <h6><strong>functions.php</strong></h6>
+                                    <span><strong>John </strong>1 Oct at 4:30 PM</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <!-- activeusers header -->
+                <div class="col-lg-5 col-md-10 col-sm-10  mt-3 mx-2 activeusers px-0">
+                    <div class="userheader d-flex justify-content-between  py-1">
+                        <div class="heading"><span>Active Users</span></div>
+                        <div class="settings"><i class="bi bi-three-dots"></i></div>
+                    </div>
+                    <!-- activeuser body -->
+                    <div class="user-body">
+                        <div class="users px-2">
+                            <div class="userimgdiv">
+                                <img src="Asset/testimonialspic.png.jpg" alt="">
+                                <div class="activegreen"></div>
+                            </div>
+                            <div class="userdetailsdiv">
+                                <h6>Malaravan</h6>
+                                <p><small>Admin</small></p>
+                            </div>
+                        </div>
+                        <div class="users px-2">
+                            <div class="userimgdiv">
+                                <img src="https://media.istockphoto.com/id/1230749818/photo/portrait-of-smiling-male-owner-of-fashion-store-standing-in-front-of-clothing-display.jpg?s=612x612&w=0&k=20&c=xoWhF-hrQcbMEPDYncHiHF8HJX2YgmYt7T-KLCPZIpY="
+                                    alt="">
+                                <div class="activegreen"></div>
+                            </div>
+                            <div class="userdetailsdiv">
+                                <h6>Malaravan</h6>
+                                <p><small>Admin</small></p>
+                            </div>
+                        </div>
+                        <div class="users px-2">
+                            <div class="userimgdiv">
+                                <img src="https://youprobablyneedahaircut.com/wp-content/uploads/2022/06/shutterstock_298040969-1536x1152.jpg"
+                                    alt="">
+                                <div class="activegreen"></div>
+                            </div>
+                            <div class="userdetailsdiv">
+                                <h6>Malaravan</h6>
+                                <p><small>Admin</small></p>
+                            </div>
+                        </div>
+                        <div class="users px-2">
+                            <div class="userimgdiv">
+                                <img src="https://th.bing.com/th/id/R.5244c1a304616db8729b44eea675e4b6?rik=ta%2bFikifyCXyAQ&riu=http%3a%2f%2fphotoheads.co.uk%2fwp-content%2fuploads%2f2020%2f05%2fheadshot-with-client-testimonial.jpg&ehk=5BPDy5fnjHoIxV9YzjB5nEzL484EYryTTFsk%2fIiRV3w%3d&risl=&pid=ImgRaw&r=0"
+                                    alt="">
+                                <div class="activegreen"></div>
+                            </div>
+                            <div class="userdetailsdiv">
+                                <h6>Malaravan</h6>
+                                <p><small>Admin</small></p>
+                            </div>
+                        </div>
+                        <div class="users px-2">
+                            <div class="userimgdiv">
+                                <img src="https://tse2.mm.bing.net/th/id/OIP.YgcRm7LoALquldt4QtMwJQHaE8?cb=12&w=1000&h=667&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                    alt="">
+                                <div class="activegreen"></div>
+                            </div>
+                            <div class="userdetailsdiv">
+                                <h6>Malaravan</h6>
+                                <p><small>Admin</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- activeuser footer -->
+                    <div class="usersfooter">
+                        <a href="">All active users <i class="bi bi-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- bandwidthheader -->
+                <div class="col-lg-5 col-md-10 col-sm-10 mt-3 mx-2  bandwidthsaved px-0">
+                    <div class="bandwidthheader d-flex justify-content-between  py-1">
+                        <div class="heading"><span>Active Users</span></div>
+                        <div class="settings"><i class="bi bi-three-dots"></i></div>
+                    </div>
+
+                    <!--bandwidth body-->
+                    <div class="bandwidth-body d-flex flex-column align-items-center justify-content-center">
+                        <div><img src="Asset/bandwidthpic.png" alt=""></div>
+                        <div>
+                            <h3><i class="bi bi-check"></i>35.75 GB saved</h3>
+                            <p>38.44 GB total bandwidth</p>
+                        </div>
+                    </div>
+
+                    <!-- bandwidth footer -->
+                    <div class="bandwidth-footer">
+                        <div class="row d-flex">
+                            <div class="col-6 d-flex align-items-end justify-content-center">
+                                <div class="dropdown">
+                                    <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Choose Dates
+                                    </button>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Last 6 months</a></li>
+                                        <li><a class="dropdown-item" href="#">Last Year</a></li>
+                                        <li><a class="dropdown-item" href="#">Last 2 Years</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-6 d-flex align-items-center justify-content-center">
+                                <a href="" class="text-decoration-none text-primary fw-medium">Help</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-md-10 col-sm-10  p-0 mt-3">
+                    <div class="topproducts-header d-flex justify-content-between">
+                        <div class="">
+                            <h6>Top Products</h6>
+                        </div>
+                        <div class="">
+                            <h6>View Details</h6>
+                        </div>
+                    </div>
+                    <div class="topproductimg">
+                        <img src="Asset/sisthdivimg.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+
+
+    <!-- ---------------------------------------------- -->
+    <!-- <footer>Footer</footer> -->
+</body>
